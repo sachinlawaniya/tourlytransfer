@@ -1,0 +1,60 @@
+# OpenAI crawlers
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /admin/
+Disallow: /payment/
+Disallow: /booking
+Disallow: /booking*
+Disallow: /booking-success*
+Disallow: /*/booking*
+Disallow: /*/booking-success*
+
+# Anthropic crawlers
+User-agent: ClaudeBot
+User-agent: Claude-User
+Allow: /
+Disallow: /admin/
+Disallow: /payment/
+Disallow: /booking
+Disallow: /booking*
+Disallow: /booking-success*
+Disallow: /*/booking*
+Disallow: /*/booking-success*
+
+# Perplexity crawlers
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Allow: /
+Disallow: /admin/
+Disallow: /payment/
+Disallow: /booking
+Disallow: /booking*
+Disallow: /booking-success*
+Disallow: /*/booking*
+Disallow: /*/booking-success*
+
+# Google AI usage
+User-agent: Google-Extended
+Allow: /
+Disallow: /admin/
+Disallow: /payment/
+Disallow: /booking
+Disallow: /booking*
+Disallow: /booking-success*
+Disallow: /*/booking*
+Disallow: /*/booking-success*
+
+# All other search engines and crawlers
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /payment/
+Disallow: /booking
+Disallow: /booking*
+Disallow: /booking-success*
+Disallow: /*/booking*
+Disallow: /*/booking-success*
+
+Sitemap: https://tourlytransfer.com/sitemap.xml

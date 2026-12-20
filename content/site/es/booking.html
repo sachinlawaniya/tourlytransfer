@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-3M24XFKC9F');
+    window.addEventListener('load', function() {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-3M24XFKC9F';
+      document.head.appendChild(s);
+    });
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5, viewport-fit=cover">
+  <meta name="description" content="Elija su vehículo y confirme su reserva de chófer a precio fijo con TourlyTransfer en Viena.">
+  <title>Elija su vehículo | TourlyTransfer</title>
+  <meta name="title" content="Elija su vehículo | TourlyTransfer">
+  <meta property="og:title" content="Elija su vehículo | TourlyTransfer">
+  <meta property="og:description" content="Elija su vehículo y confirme su reserva de chófer a precio fijo con TourlyTransfer en Viena.">
+  <meta name="twitter:title" content="Elija su vehículo | TourlyTransfer">
+  <meta name="twitter:description" content="Elija su vehículo y confirme su reserva de chófer a precio fijo con TourlyTransfer en Viena.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="500x500" href="/assets/favicon-500.png">
+  <link rel="apple-touch-icon" href="/assets/favicon-180.png">
+  <link rel="preload" href="/assets/fontawesome/css/all.min.css?v=3" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="/assets/fontawesome/css/all.min.css?v=3"></noscript>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap"></noscript>
+
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="/styles.css?v=121">
+</head>
+<body>
+
+  <!-- Premium Header & Navigation -->
+  <header>
+    <div class="nav-container">
+      <a href="/es/" class="logo">
+        Tourly<span>Transfer</span>
+      </a>
+
+            <ul class="nav-links">
+        <li class="has-dropdown">
+          <a href="/services">Servicios <i class="fas fa-chevron-down nav-caret"></i></a>
+          <ul class="nav-dropdown">
+            <li><a href="/airport-transfer">Traslado Aeropuerto Viena</a></li>
+            <li><a href="/hourly-chauffeur">Chófer por Horas</a></li>
+            <li><a href="/corporate-chauffeur">Chófer Corporativo</a></li>
+            <li><a href="/event-transportation">Transporte para Eventos &amp; Grupos</a></li>
+            <li><a href="/fleet">Flota de Vehículos</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="/vienna-sightseeing-tour">Tours por Viena <i class="fas fa-chevron-down nav-caret"></i></a>
+          <ul class="nav-dropdown">
+            <li><a href="/vienna-sightseeing-tour">Tour por Viena</a></li>
+            <li><a href="/custom-private-tours">Tours Privados a Medida</a></li>
+            <li><a href="/hallstatt-day-trip">Excursión a Hallstatt</a></li>
+            <li><a href="/salzburg-day-trip">Excursión a Salzburgo</a></li>
+            <li><a href="/wachau-valley-day-trip">Excursión al Valle de Wachau</a></li>
+            <li><a href="/bratislava-day-trip">Excursión a Bratislava</a></li>
+            <li><a href="/budapest-day-trip">Excursión a Budapest</a></li>
+            <li><a href="/prague-day-trip">Excursión a Praga</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="/vienna-salzburg-transfer">Traslados Entre Ciudades <i class="fas fa-chevron-down nav-caret"></i></a>
+          <ul class="nav-dropdown">
+            <li><a href="/vienna-salzburg-transfer">Viena a Salzburgo</a></li>
+            <li><a href="/vienna-budapest-transfer">Viena a Budapest</a></li>
+            <li><a href="/vienna-prague-transfer">Viena a Praga</a></li>
+            <li><a href="/vienna-bratislava-transfer">Viena a Bratislava</a></li>
+          </ul>
+        </li>
+        <li><a href="/business">Empresas</a></li>
+        <li class="has-dropdown">
+          <a href="/about">Sobre nosotros <i class="fas fa-chevron-down nav-caret"></i></a>
+          <ul class="nav-dropdown">
+            <li><a href="/about">Sobre nosotros</a></li>
+            <li><a href="/blog">Blog</a></li>
+          </ul>
+        </li>
+      </ul>
+      
+      <div class="nav-actions">
+        <div class="lang-switcher" id="lang-switcher">
+          <button class="lang-switcher-btn" id="lang-switcher-btn" aria-haspopup="true" aria-expanded="false">
+            <i class="fas fa-globe"></i> ES
+          </button>
+          <ul class="lang-switcher-menu" id="lang-switcher-menu">
+            <li><a href="/booking">English</a></li>
+            <li><a href="/de/booking">Deutsch</a></li>
+            <li><a href="/fr/booking">Français</a></li>
+            <li><a href="/es/booking" class="active">Español</a></li>
+            <li><a href="/it/booking">Italiano</a></li>
+            <li><a href="/zh/booking">中文</a></li>
+            <li><a href="/ar/booking" hreflang="ar">العربية</a></li>
+          </ul>
+        </div>
+        <a href="/es/#booking-calculator" class="btn-premium"><i class="fas fa-car"></i> Reservar</a>
+      </div>
+
+      </div>
+        <button class="menu-toggle" aria-label="Alternar menú">
+        <i class="fas fa-bars"></i>
+      </button>
+  </header>
+
+  <!-- Subpage Intro Header -->
+  <section class="subpage-hero">
+    <span class="hero-subtitle">Paso 2 de 3</span>
+    <h1>Elija su vehículo.</h1>
+    <p id="journey-summary">Cargando los detalles de su viaje&hellip;</p>
+  </section>
+
+  <!-- Vehicle Selection + Confirm -->
+  <section class="section" style="padding-top: 1rem;">
+    <div class="business-container booking-vehicle-panel">
+      <a href="/es/#booking-calculator" class="booking-step-back">
+        <span>&larr;</span> Editar detalles del viaje
+      </a>
+
+      <p class="booking-error-line" id="booking-error-line" role="alert" hidden></p>
+
+      <!-- Route map -->
+      <div class="route-map-card" id="route-map-card" hidden>
+        <div id="route-map" role="img" aria-label="Mapa de su ruta de recogida y destino"></div>
+        <p class="route-map-stats" id="route-map-stats"></p>
+      </div>
+
+      <!-- Vehicle Selection Cards -->
+      <div class="form-group">
+        <label id="vehicle-cards-label">Clase de vehículo</label>
+        <div class="vehicle-cards" id="vehicle-cards" role="radiogroup" aria-labelledby="vehicle-cards-label">
+          <button type="button" class="vehicle-card selected" data-vehicle="sedan_business" role="radio" aria-checked="true">
+            <span class="vehicle-card-badge">Más popular</span>
+            <span class="vehicle-card-image">
+              <img src="/assets/e_class.webp" alt="" style="filter: brightness(0.85) contrast(1.15);" width="1376" height="768">
+            </span>
+            <span class="vehicle-card-body">
+              <span class="vehicle-card-info">
+                <strong>Sedán Business</strong>
+                <span>Clase E &middot; 3 pasajeros &middot; 2 maletas</span>
+              </span>
+              <span class="vehicle-card-price" data-price>&ndash;</span>
+            </span>
+          </button>
+          <button type="button" class="vehicle-card" data-vehicle="sedan_first" role="radio" aria-checked="false">
+            <span class="vehicle-card-image">
+              <img src="/assets/s_class.webp" alt="Mercedes-Benz S-Class First Class Sedan" width="1376" height="768">
+            </span>
+            <span class="vehicle-card-body">
+              <span class="vehicle-card-info">
+                <strong>Sedán First Class</strong>
+                <span>Clase S &middot; 3 pasajeros &middot; 2 maletas</span>
+              </span>
+              <span class="vehicle-card-price" data-price>&ndash;</span>
+            </span>
+          </button>
+          <button type="button" class="vehicle-card" data-vehicle="van_business" role="radio" aria-checked="false">
+            <span class="vehicle-card-image">
+              <img src="/assets/v_class.webp" alt="Mercedes-Benz V-Class Business Van" width="1376" height="768">
+            </span>
+            <span class="vehicle-card-body">
+              <span class="vehicle-card-info">
+                <strong>Furgoneta Business</strong>
+                <span>Clase V &middot; 7 pasajeros &middot; 7 maletas</span>
+              </span>
+              <span class="vehicle-card-price" data-price>&ndash;</span>
+            </span>
+          </button>
+        </div>
+      </div>
+      <div class="trip-detail-row">
+        <div class="stepper-control">
+          <span class="stepper-label"><i class="fas fa-user"></i> Pasajeros</span>
+          <div class="stepper-buttons">
+            <button type="button" class="stepper-btn" id="passengers-decrement" aria-label="Reducir pasajeros">&minus;</button>
+            <span class="stepper-value" id="passengers-value" aria-live="polite">1</span>
+            <button type="button" class="stepper-btn" id="passengers-increment" aria-label="Aumentar pasajeros">+</button>
+          </div>
+        </div>
+        <div class="stepper-control">
+          <span class="stepper-label"><i class="fas fa-suitcase"></i> Piezas de equipaje</span>
+          <div class="stepper-buttons">
+            <button type="button" class="stepper-btn" id="luggage-decrement" aria-label="Reducir piezas de equipaje">&minus;</button>
+            <span class="stepper-value" id="luggage-value" aria-live="polite">1</span>
+            <button type="button" class="stepper-btn" id="luggage-increment" aria-label="Aumentar piezas de equipaje">+</button>
+          </div>
+        </div>
+      </div>
+
+      <label class="baby-seat-check">
+        <input type="checkbox" id="baby-seat-checkbox">
+        <span>Silla de bebé/niño necesaria</span>
+      </label>
+
+
+      <!-- Flight number: shown only for airport transfers -->
+      <div class="form-group" id="flight-row" style="display: none;">
+        <label for="flight-num">Número de vuelo (Llegadas VIE)</label>
+        <input type="text" id="flight-num" placeholder="p. ej. OS 123">
+      </div>
+
+            <!-- Estimate Price Panel (Authoritative Bill Box) -->
+      <div class="estimate-box">
+        <div class="est-header">
+          <div class="est-details">
+            <span>PARÁMETROS ESTIMADOS</span>
+            <strong id="est-distance">--</strong>
+            <strong id="est-duration">--</strong>
+          </div>
+          <div class="est-price">
+            <span>PRECIO FIJO</span>
+            <h3>&euro;<span id="est-price-val">--</span></h3>
+          </div>
+        </div>
+
+        <!-- Itemized Fare Breakdown & Surcharge Box (Inside Bill Box) -->
+        <div class="booking-fare-breakdown" id="booking-fare-breakdown" style="display: none;">
+          <div class="breakdown-header">
+            <strong>
+              <i class="fas fa-file-invoice-dollar" style="color: var(--color-champagne-gold, #c5a059); margin-right: 0.35rem;"></i>
+              <span id="breakdown-title-text">Fare Breakdown &amp; Extras</span>
+            </strong>
+            <span id="breakdown-vehicle-name">Business Sedan</span>
+          </div>
+
+          <div class="breakdown-list">
+            <!-- 1. Base Journey Fare -->
+            <div class="breakdown-row" id="breakdown-base-row">
+              <span class="breakdown-label" id="breakdown-base-label">Base Journey Rate</span>
+              <span class="breakdown-value" id="breakdown-base-val">&euro;--</span>
+            </div>
+
+            <!-- 2. Surcharge Row (Separate!) -->
+            <div id="breakdown-surcharge-group" style="display: none;">
+              <div class="breakdown-row">
+                <span class="breakdown-label">
+                  <i class="fas fa-road" style="color: #b45309; margin-right: 0.35rem;"></i>
+                  <span id="breakdown-surcharge-name">Cross-Border Surcharge</span>
+                </span>
+                <span class="breakdown-value breakdown-surcharge-val" id="breakdown-surcharge-val">+&euro;0.00</span>
+              </div>
+              <div class="breakdown-details" id="breakdown-surcharge-details"></div>
+            </div>
+
+            <!-- 3. Child Safety Seat Row (Separate!) -->
+            <div class="breakdown-row" id="breakdown-childseat-row" style="display: none;">
+              <span class="breakdown-label">
+                <i class="fas fa-baby" style="color: #b45309; margin-right: 0.35rem;"></i>
+                <span id="breakdown-childseat-label">Child Safety Seat(s)</span>
+              </span>
+              <span class="breakdown-value breakdown-surcharge-val" id="breakdown-childseat-val">+&euro;0.00</span>
+            </div>
+
+            <!-- 4. Promo Discount Row (Separate!) -->
+            <div class="breakdown-row" id="breakdown-promo-row" style="display: none;">
+              <span class="breakdown-label" style="color: #15803d;">
+                <i class="fas fa-tag" style="margin-right: 0.35rem;"></i>
+                <span id="breakdown-promo-label">Promotional Discount (WELCOME10 -10%)</span>
+              </span>
+              <span class="breakdown-value breakdown-promo-val" id="breakdown-promo-val">-&euro;0.00</span>
+            </div>
+
+            <!-- 5. Total Final Amount Row -->
+            <div class="breakdown-total-row">
+              <strong id="breakdown-total-label">Total Amount to Pay:</strong>
+              <span class="breakdown-total-val">&euro;<span id="breakdown-total-val">--</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="estimate-surcharge-info" style="display: none;"></div>
+
+      <div class="form-group">
+        <label for="booking-email">Correo electrónico</label>
+        <input type="email" id="booking-email" placeholder="usted@ejemplo.com" required>
+      </div>
+
+      <button type="button" class="btn-submit-booking" id="request-booking-btn" style="width: 100%; border-radius: 9999px;">
+        Pagar y confirmar la reserva
+      </button>
+
+      <p class="booking-reassurance">
+        Pago seguro con tarjeta &middot; 15 minutos de espera gratis &middot; Cancelación gratuita hasta 12 h antes de la recogida
+      </p>
+    </div>
+  </section>
+
+  <!-- Premium Footer -->
+  <footer class="section-dark">
+    <div class="footer-grid">
+      <div class="footer-col footer-about">
+        <a href="/" class="logo" style="color: #ffffff;">Tourly<span style="color: #8B6A32;">Transfer</span></a>
+        <p style="color: #DED8CE;">A premier chauffeur company based in Vienna, Austria. Providing elite airport transfers, direct city-to-city private transfers, and bespoke European day trips.</p>
+        <div class="contact-info">
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <a href="https://maps.google.com/?q=Rennbahnweg+27/21,+1220+Wien" target="_blank" rel="noopener noreferrer" style="color: #DED8CE;">Rennbahnweg 27/21, 1220 Wien</a>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-phone-alt"></i>
+            <a href="tel:+436766663733" style="color: #DED8CE;">+43 676 6663733</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul class="footer-links">
+          <li><a href="/airport-transfer">Vienna Airport Transfer</a></li>
+          <li><a href="/hourly-chauffeur">Hourly Chauffeur</a></li>
+          <li><a href="/corporate-chauffeur">Corporate Chauffeur</a></li>
+          <li><a href="/event-transportation">Event Transportation</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Popular Destinations</h4>
+        <ul class="footer-links">
+          <li><a href="/hallstatt-day-trip">Hallstatt</a></li>
+          <li><a href="/salzburg-day-trip">Salzburg</a></li>
+          <li><a href="/wachau-valley-day-trip">Wachau Valley</a></li>
+          <li><a href="/budapest-day-trip">Budapest</a></li>
+          <li><a href="/prague-day-trip">Prague</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Transfers</h4>
+        <ul class="footer-links">
+          <li><a href="/austria-private-transfers">Austria Transfers</a></li>
+          <li><a href="/vienna-salzburg-transfer">Vienna to Salzburg</a></li>
+          <li><a href="/vienna-graz-transfer">Vienna to Graz</a></li>
+          <li><a href="/vienna-linz-transfer">Vienna to Linz</a></li>
+          <li><a href="/vienna-innsbruck-transfer">Vienna to Innsbruck</a></li>
+          <li><a href="/vienna-kitzbuhel-transfer">Vienna to Kitzbuhel</a></li>
+          <li><a href="/vienna-zell-am-see-kaprun-transfer">Vienna to Zell am See</a></li>
+          <li><a href="/vienna-semmering-rax-ski-transfer">Vienna to Semmering &amp; Rax</a></li>
+          <li><a href="/vienna-budapest-transfer">Vienna to Budapest</a></li>
+          <li><a href="/vienna-prague-transfer">Vienna to Prague</a></li>
+          <li><a href="/vienna-bratislava-transfer">Vienna to Bratislava</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul class="footer-links">
+          <li><a href="/about">About</a></li>
+          <li><a href="/blog">Blog</a></li>
+          <li><a href="/faq">FAQ</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <li><a href="/privacy-policy">Privacy Policy</a></li>
+          <li><a href="/terms">Terms</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p style="color: #DED8CE;">&copy; 2026 TourlyTransfer. All rights reserved. Licensed Passenger Transport Operator. UID: ATU79435924.</p>
+      <div class="footer-legal-links">
+        <a href="/privacy-policy">Privacy Policy</a>
+        <a href="/cancellation-policy">Cancellation Policy</a>
+        <a href="/impressum">Impressum</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/436766663733" class="floating-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Chatear por WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- JS Logic -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="/app.js?v=124"></script>
+</body>
+</html>

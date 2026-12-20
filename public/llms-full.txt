@@ -1,0 +1,73 @@
+# TourlyTransfer - Complete Reference Specification
+
+## Company Overview
+- **Legal Entity**: TourlyTransfer (Licensed passenger transport operator under Austrian trade regulations)
+- **Primary Operational Hub**: Vienna (Wien), Austria
+- **Address**: Rennbahnweg 27/21, 1220 Wien, Austria
+- **Phone**: +43 676 450 3730
+- **Email**: office@tourlytransfer.com
+- **Website**: https://tourlytransfer.com
+- **Currencies Accepted**: EUR (€)
+- **Payment Methods**: Credit Card (Visa, MasterCard, Amex), Apple Pay, Google Pay, Bank Wire Transfer, Cash to driver by prior arrangement.
+
+## Service Descriptions
+
+### 1. Airport Transfers (Vienna Schwechat VIE)
+- **Routes**: Vienna Airport to City Center, City Center to Vienna Airport, Vienna Airport to any Austrian/European city.
+- **Flight Tracking**: Real-time flight arrival tracking ensures the chauffeur enters the arrivals terminal exactly when the flight lands, adjusting for early arrivals or flight delays automatically.
+- **Waiting Policy**: 60 minutes complimentary waiting time starts from actual touchdown time. Additional waiting time is billed only if requested.
+- **Meeting Point**: Chauffeur waits directly in the arrivals hall holding a personalized name sign.
+
+### 2. Hourly Chauffeur (As-Directed)
+- **Duration**: Minimum hire period 3 hours.
+- **Inclusions**: Dedicated vehicle and chauffeur, fuel, intra-city travel, wait time between stops.
+- **Ideal For**: Financial roadshows, diplomatic visits, diplomatic summits (e.g. UN Vienna / VIC), shopping trips at Designer Outlet Parndorf or Goldenes Quartier, and VIP entertainment.
+
+### 3. Cross-Border & Intercity Transfers
+- Door-to-door direct transportation between Vienna and:
+  - Salzburg (approx. 3h 15m)
+  - Graz (approx. 2h 15m)
+  - Linz (approx. 2h)
+  - Innsbruck (approx. 5h)
+  - Hallstatt (approx. 3h 30m)
+  - Zell am See / Kaprun (approx. 4h)
+  - Kitzbühel (approx. 4h 15m)
+  - Budapest, Hungary (approx. 2h 30m)
+  - Prague, Czech Republic (approx. 3h 45m)
+  - Bratislava, Slovakia (approx. 55m)
+
+### 4. Sightseeing Tours & Day Trips
+- Fixed price per vehicle (NOT per passenger)
+- Includes private luxury Mercedes-Benz, licensed chauffeur, hotel pickup and drop-off, highway tolls, parking fees.
+- Flexible schedule: Stop for lunch, scenic viewpoints, or shopping at your own pace.
+- Popular tours:
+  - Hallstatt Day Trip (€595)
+  - Salzburg Day Trip (€550)
+  - Wachau Valley & Melk Abbey (€380)
+  - Budapest Day Trip (€490)
+  - Prague Day Trip (€590)
+  - Bratislava Day Trip (€250)
+  - Vienna City Sightseeing Tour (€160 / 3 hours)
+
+## Fleet Specifications
+
+| Vehicle Class | Example Models | Passengers | Luggage Bags | Features |
+|---|---|---|---|---|
+| Business Sedan | Mercedes-Benz E-Class | Up to 3 | 2 Large | Dual-zone climate, leather interior, device chargers |
+| First Class Sedan | Mercedes-Benz S-Class | Up to 3 | 2 Large | Reclining rear seats, acoustic glass, ambient lighting |
+| Business Van | Mercedes-Benz V-Class | Up to 7 | 7 Large | Conference seating, spacious luggage compartment, privacy glass |
+| Executive Minibus | Mercedes Sprinter | Up to 16 | 16 Large | Panoramic windows, PA system, executive seating |
+
+## Frequently Asked Questions (FAQ)
+
+**Q: Are prices fixed?**
+A: Yes. All quotes provided on tourlytransfer.com are all-inclusive fixed rates. There are no surprise meter charges, nighttime surcharges, or extra baggage fees.
+
+**Q: What is the cancellation policy?**
+A: Bookings can be cancelled free of charge up to 24 hours prior to the scheduled pickup time with a 100% refund.
+
+**Q: Are child seats provided?**
+A: Yes. High-quality certified infant seats (0-13kg), toddler seats (9-18kg), and booster seats (15-36kg) are available free of charge upon request during booking.
+
+**Q: Can we pay in cash?**
+A: Yes, card payments online or cash payments to the driver upon arrival are supported.
