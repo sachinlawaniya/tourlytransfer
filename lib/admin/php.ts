@@ -124,7 +124,7 @@ function offsetString(date: Date, colon: boolean): string {
   return `${sign}${pad(Math.floor(Math.abs(off) / 60))}${colon ? ":" : ""}${pad(Math.abs(off) % 60)}`;
 }
 
-/** PHP date($format, $timestamp) in the server's timezone (set TZ to match the PHP host, which defaults to UTC). */
+/** PHP date($format, $timestamp) in the server runtime's timezone. */
 export function phpDate(format: string, timestamp?: number | null): string {
   const d = timestamp === undefined || timestamp === null ? new Date() : new Date(timestamp * 1000);
   let out = "";
