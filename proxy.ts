@@ -1,9 +1,5 @@
 import { NextResponse, type NextRequest } from "next/server";
-import fs from "node:fs";
-import path from "node:path";
 import { isRuntimePublicFile, PUBLIC_DIR, RUNTIME_FILE_PREFIX } from "./lib/runtime-public";
-
-const SITE_DIR = path.join(process.cwd(), "content", "site");
 
 // Rule-for-rule port of the original .htaccess (canonical host, 301s, clean URLs, blocked paths, security headers).
 
@@ -102,54 +98,12 @@ export function proxy(request: NextRequest) {
 
   const blogSlug = path.match(/^blog\/([a-z0-9-]+)\/?$/);
   if (blogSlug) {
-    if (!siteResourceExists(`/blog-${blogSlug[1]}`)) return notFound();
     const url = request.nextUrl.clone();
     url.pathname = `/blog-${blogSlug[1]}`;
     return withSecurityHeaders(NextResponse.rewrite(url));
   }
 
-  if (!siteResourceExists(pathname)) return notFound();
-
   return withSecurityHeaders(NextResponse.next());
-}
-
-// Paths handled by route handlers rather than files (the PHP scripts and the admin panel).
-const SCRIPT_ROUTES = new Set([
-  "/payment/quote.php", "/payment/create-checkout-session.php", "/payment/create-booking-request.php",
-  "/payment/verify.php", "/payment/webhook.php", "/payment/submit-enquiry.php",
-  "/create-checkout-session.php", "/create-booking-request.php", "/verify.php", "/webhook.php",
-]);
-
-/** Whether Apache would have found something at this path (a page, a static file or a PHP script). */
-function siteResourceExists(pathname: string): boolean {
-  if (SCRIPT_ROUTES.has(pathname) || /^\/admin(\/|$)/.test(pathname) || pathname.startsWith(`${RUNTIME_FILE_PREFIX}/`)) return true;
-  let rel: string;
-  try {
-    rel = decodeURIComponent(pathname).replace(/^\/+/, "");
-  } catch {
-    return false;
-  }
-  if (rel.split("/").some((part) => part === "..")) return false;
-  const isFile = (file: string) => {
-    try {
-      return fs.statSync(file).isFile();
-    } catch {
-      return false;
-    }
-  };
-  if (rel === "" || rel.endsWith("/")) return isFile(path.join(SITE_DIR, rel, "index.html"));
-  return isFile(path.join(SITE_DIR, `${rel}.html`)) || isFile(path.join(SITE_DIR, rel, "index.html")) || isFile(path.join(PUBLIC_DIR, rel));
-}
-
-/** ErrorDocument 404 /404.html */
-function notFound() {
-  let body = "Not Found";
-  try {
-    body = fs.readFileSync(path.join(SITE_DIR, "404.html"), "utf8");
-  } catch {
-    // keep plain text
-  }
-  return withSecurityHeaders(new NextResponse(body, { status: 404, headers: { "Content-Type": "text/html; charset=UTF-8" } }));
 }
 
 export const config = {
