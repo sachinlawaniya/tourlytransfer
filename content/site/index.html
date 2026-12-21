@@ -744,7 +744,7 @@
     .luxury-feature-card {
       background: #FFFFFF !important;
       border: 1px solid rgba(197, 168, 128, 0.3) !important;
-      border-radius: 12px !important;
+      border-radius: 999px !important;
       padding: 1.65rem 1.45rem !important;
       text-align: left !important;
       box-shadow: 0 4px 16px rgba(24, 5, 20, 0.04) !important;
@@ -1611,7 +1611,7 @@
       height: 0 !important;
       margin: 0 !important;
       padding: 0 !important;
-      opacity: 0 !important;
+      opacity: 0;
       pointer-events: none !important;
     }
 
@@ -6676,12 +6676,67 @@
   </style>
   <style id="hero-background-photo-redesign">
     .hero.apt-hero-ref {
+      position: relative !important;
       background-color: #141310 !important;
-      background-image: linear-gradient(90deg, rgba(20, 19, 16, .94) 0%, rgba(20, 19, 16, .84) 35%, rgba(20, 19, 16, .48) 62%, rgba(20, 19, 16, .24) 100%), url('/assets/hero_vienna_night_drive.png') !important;
+      background-image: none !important;
+      isolation: isolate !important;
+      overflow: hidden !important;
+    }
+
+    .apt-hero-bg-carousel {
+      position: absolute !important;
+      inset: 0 !important;
+      z-index: 0 !important;
+      overflow: hidden !important;
+      pointer-events: none !important;
+      background: #141310 !important;
+    }
+
+    .hero.apt-hero-ref > .hero-container {
+      position: relative !important;
+      z-index: 1 !important;
+    }
+
+    .apt-hero-bg-carousel .apt-hero-bg-slide {
+      position: absolute !important;
+      inset: 0 !important;
+      opacity: 0;
+      transform: scale(1.08);
       background-repeat: no-repeat !important;
       background-position: center right !important;
       background-size: cover !important;
-      background-attachment: scroll !important;
+      animation: aptHeroBgCrossfade 24s linear infinite !important;
+      will-change: opacity !important;
+    }
+
+    .apt-hero-bg-carousel .apt-hero-bg-slide:nth-child(1) {
+      background-image: url('/assets/hero-carousel-1.webp') !important;
+      animation-delay: 0s !important;
+    }
+
+    .apt-hero-bg-carousel .apt-hero-bg-slide:nth-child(2) {
+      background-image: url('/assets/hero-carousel-2.webp') !important;
+      animation-delay: -8s !important;
+    }
+
+    .apt-hero-bg-carousel .apt-hero-bg-slide:nth-child(3) {
+      background-image: url('/assets/hero-carousel-3.webp') !important;
+      animation-delay: -16s !important;
+    }
+
+    .apt-hero-bg-carousel::after {
+      content: '' !important;
+      position: absolute !important;
+      inset: 0 !important;
+      background: linear-gradient(90deg, rgba(20, 19, 16, .94) 0%, rgba(20, 19, 16, .84) 35%, rgba(20, 19, 16, .48) 62%, rgba(20, 19, 16, .24) 100%) !important;
+    }
+
+    @keyframes aptHeroBgCrossfade {
+      0% { opacity: 0; transform: scale(1.08); }
+      5% { opacity: 1; transform: scale(1.07); }
+      27% { opacity: 1; transform: scale(1); }
+      35% { opacity: 0; transform: scale(1); }
+      100% { opacity: 0; transform: scale(1.08); }
     }
 
     .hero.apt-hero-ref .apt-hero-photo {
@@ -6689,16 +6744,23 @@
     }
 
     @media(max-width:768px) {
-      .hero.apt-hero-ref {
-        background-image: linear-gradient(180deg, rgba(20, 19, 16, .50) 0%, rgba(20, 19, 16, .75) 42%, #141310 100%), url('/assets/hero_vienna_night_drive.png') !important;
-        background-repeat: no-repeat !important;
-        background-position: center top, 72% top !important;
-        background-size: 100% 440px, auto 440px !important;
+      .apt-hero-bg-carousel .apt-hero-bg-slide {
+        background-position: 68% top !important;
+        background-size: auto 480px !important;
+      }
+
+      .apt-hero-bg-carousel::after {
+        background: linear-gradient(180deg, rgba(20, 19, 16, .48) 0%, rgba(20, 19, 16, .76) 42%, #141310 100%) !important;
       }
 
       .hero.apt-hero-ref .apt-hero-photo {
         display: none !important;
       }
+    }
+
+    @media(prefers-reduced-motion: reduce) {
+      .apt-hero-bg-carousel .apt-hero-bg-slide { animation: none !important; }
+      .apt-hero-bg-carousel .apt-hero-bg-slide:nth-child(1) { opacity: 1 !important; transform:none!important; }
     }
   </style>
   <style id="hero-proof-strip-redesign">
@@ -7639,7 +7701,7 @@
       justify-content: center !important;
       flex-wrap: wrap !important;
       gap: .45rem !important;
-      margin-top: 1.15rem !important;
+      margin-top: 0 !important;
       text-align: center !important;
     }
 
@@ -7918,6 +7980,63 @@
     }
   </style>
   <style id="hero-top-spacing">
+    .apt-hero-google-proof {
+      display: inline-flex !important;
+      align-items: center !important;
+      gap: .65rem !important;
+      width: fit-content !important;
+      height: 58px !important;
+      min-height: 58px !important;
+      box-sizing: border-box !important;
+      margin: 0 !important;
+      padding: .55rem .65rem .55rem .8rem !important;
+      border: 1px solid rgba(244, 239, 229, .28) !important;
+      border-radius: 12px !important;
+      background: rgba(13, 13, 12, .72) !important;
+      color: #f4efe5 !important;
+      text-decoration: none !important;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, .2) !important;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+    .apt-hero-google-proof:hover { border-color: rgba(198, 163, 101, .72) !important; }
+    .apt-hero-google-stars { color: #d0ad70 !important; letter-spacing: .13em !important; font-size: .92rem !important; white-space: nowrap !important; }
+    .apt-hero-google-mark { display:inline-grid!important;place-items:center!important;width:25px!important;height:25px!important;flex:0 0 25px!important;border-radius:50%!important;background:#fff!important;color:#4285f4!important; }
+    .apt-hero-google-mark .fa-google { color:transparent!important;font-size:15px!important;line-height:1!important; }
+    .apt-hero-google-mark .fa-google::before {
+      color:transparent!important;
+      background:conic-gradient(from -42deg,#4285f4 0deg 92deg,#34a853 92deg 176deg,#fbbc05 176deg 258deg,#ea4335 258deg 322deg,#4285f4 322deg 360deg)!important;
+      background-clip:text!important;
+      -webkit-background-clip:text!important;
+    }
+    .apt-hero-google-copy { display:grid!important;gap:.1rem!important;line-height:1.15!important; }
+    .apt-hero-google-copy>span { color:#d3cec4!important;font-size:.7rem!important; }
+    .apt-hero-google-copy strong { color:#fff!important;font-size:.88rem!important;font-weight:650!important; }
+    .apt-hero-google-arrow { display:grid!important;place-items:center!important;width:30px!important;height:30px!important;border:1px solid rgba(244,239,229,.48)!important;border-radius:50%!important;color:#fff!important;font-size:1.05rem!important; }
+    .hero.apt-hero-ref .hero-ctas { align-items:center!important;gap:.75rem!important; }
+    .hero.apt-hero-ref .hero-ctas>.apt-hero-routes-cta {
+      display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:.8rem!important;
+      height:58px!important;min-height:58px!important;box-sizing:border-box!important;padding:0 1.6rem!important;
+      border:0!important;border-radius:999px!important;background:#d2a33f!important;color:#17130b!important;
+      font-size:.98rem!important;font-weight:700!important;text-decoration:none!important;white-space:nowrap!important;
+      transition:background-color .2s ease,transform .2s ease!important;
+    }
+    .hero.apt-hero-ref .hero-ctas>.apt-hero-google-proof {
+      border-radius:999px!important;
+    }
+    .hero.apt-hero-ref .hero-ctas>.apt-hero-routes-cta:hover { background:#e0b44f!important;transform:translateY(-1px)!important; }
+    .apt-hero-routes-cta span { font-size:1.2rem!important;line-height:1!important; }
+    @media(max-width:600px) {
+      .hero.apt-hero-ref .hero-ctas { align-items:center!important;flex-wrap:wrap!important;gap:.6rem!important; }
+      .apt-hero-google-proof { gap:.5rem!important;padding:.45rem .55rem .45rem .65rem!important; }
+      .hero.apt-hero-ref .hero-ctas>.apt-hero-routes-cta { height:52px!important;min-height:52px!important;padding:0 1.2rem!important;font-size:.88rem!important; }
+      .apt-hero-google-proof { height:52px!important;min-height:52px!important; }
+      .apt-hero-google-stars { font-size:.76rem!important;letter-spacing:.08em!important; }
+      .apt-hero-google-mark { width:22px!important;height:22px!important;font-size:.88rem!important; }
+      .apt-hero-google-copy>span { font-size:.64rem!important; }
+      .apt-hero-google-copy strong { font-size:.78rem!important; }
+      .apt-hero-google-arrow { width:26px!important;height:26px!important;font-size:.92rem!important; }
+    }
     main.apt-home-layout>.apt-hero-ref { position:relative!important;z-index:10!important;overflow:visible!important; }
     #booking-calculator { position:relative!important;z-index:11!important;overflow:visible!important; }
     #booking-calculator .ttb-ac { z-index:9999!important; }
@@ -7934,6 +8053,19 @@
     #booking-calculator #vdt-hw-rh option,
     #booking-calculator #vdt-hw-rtr option { color:#211f1a!important;background:#f4efe5!important; }
     @media(min-width:769px) {
+      .hero.apt-hero-ref #booking-calculator.booking-vdt-root.vdt-hero-widget {
+        background:transparent!important;background-color:transparent!important;border:0!important;box-shadow:none!important;padding:1rem 0!important;
+      }
+      #booking-calculator #vdt-hw-tabs,
+      #booking-calculator #vdt-hw-tabs .tab,
+      #booking-calculator #vdt-hw-tabs .tab[aria-selected="true"] {
+        background:transparent!important;background-color:transparent!important;
+      }
+      #booking-calculator .vdt-hw-badge,
+      #booking-calculator #vdt-hw-tabs .tab,
+      #booking-calculator .vdt-hw-perks {
+        text-shadow:0 1px 6px rgba(0,0,0,.55)!important;
+      }
       #booking-calculator #vdt-hw-f-pu,
       #booking-calculator #vdt-hw-f-dr,
       #booking-calculator #vdt-hw-f-d,
@@ -7952,10 +8084,13 @@
       #booking-calculator #vdt-hw-submit:hover { background:#b8914e!important;color:#19160f!important;transform:none!important; }
     }
     main.apt-home-layout>.apt-hero-ref {
-      padding-top: 7.25rem !important;
+      padding-top: 4rem !important;
     }
 
     @media(max-width:768px) {
+      .hero.apt-hero-ref #booking-calculator.booking-vdt-root.vdt-hero-widget {
+        background:#1c1b18!important;background-color:#1c1b18!important;border:1px solid #363229!important;
+      }
       main.apt-home-layout>.apt-hero-ref {
         padding-top: 2.6rem !important;
       }
@@ -8111,6 +8246,11 @@
   </header>
   <main class="apt-home-layout">
     <section class="hero section-dark apt-hero-ref">
+      <div class="apt-hero-bg-carousel" aria-hidden="true">
+        <span class="apt-hero-bg-slide"></span>
+        <span class="apt-hero-bg-slide"></span>
+        <span class="apt-hero-bg-slide"></span>
+      </div>
       <div class="hero-container">
         <div class="hero-content">
           <span class="hero-subtitle">TOURLYTRANSFER CHAUFFEUR SERVICE</span>
@@ -8126,15 +8266,20 @@
             <li>Child Seats Available</li>
           </ul>
           <div class="hero-ctas">
-            <a class="btn-primary" href="booking">Get Your Fixed-Price Quote</a>
-            <a class="btn-secondary" href="#services">Explore Our Services</a>
+            <a class="apt-hero-routes-cta" href="#popular-routes">Explore Popular Routes <span aria-hidden="true">&#8594;</span></a>
+            <a class="apt-hero-google-proof" href="https://search.google.com/local/reviews?placeid=ChIJN1Nh9ywHbUcREWzoYFhzXNA" target="_blank" rel="noopener noreferrer" aria-label="Google rating 5.0, more than 90 reviews">
+            <span class="apt-hero-google-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="apt-hero-google-mark" aria-hidden="true"><i class="fab fa-google"></i></span>
+            <span class="apt-hero-google-copy"><span>Google &#183; 5.0</span><strong>90+ reviews</strong></span>
+            <span class="apt-hero-google-arrow" aria-hidden="true">&#8599;</span>
+          </a>
           </div>
         </div>
         <img class="apt-hero-photo" src="assets/hero_bg_driver_visible.webp" alt="Chauffeur car outside a Vienna hotel"
           fetchpriority="high" />
         <!-- Booking Widget Card -->
         <div class="booking-widget booking-vdt-root vdt-hero-widget" id="booking-calculator"
-          style="position:static!important;grid-column:1 / -1!important;grid-row:2!important;width:100%!important;max-width:none!important;margin:0!important;background:#1c1b18!important;background-color:#1c1b18!important;border:1px solid #363229!important;border-radius:3px!important;box-shadow:none!important;color:#eee8dc!important;">
+          style="position:static!important;grid-column:1 / -1!important;grid-row:2!important;width:100%!important;max-width:none!important;margin:0!important;border-radius:3px!important;box-shadow:none!important;color:#eee8dc!important;">
           <div data-default-mode="transfer" id="vdt-hero-step1">
             <div class="vdt-hw-top">
               <div class="vdt-hw-badge">
@@ -8394,7 +8539,7 @@
         </div>
       </div>
     </section>
-    <section class="section section-dark apt-sec-routes">
+    <section class="section section-dark apt-sec-routes" id="popular-routes">
       <div class="section-container">
         <div class="routes-header-row">
           <div class="routes-header-left">
@@ -8636,7 +8781,7 @@
           </div>
         </div>
         <div style="text-align: center; margin-top: 3rem;">
-          <a class="btn-primary" href="/#booking-calculator">Calculate Fixed Price <i
+          <a class="btn-primary" href="/booking">Book Your Ride <i
               class="fas fa-arrow-right"></i></a>
         </div>
       </div>
